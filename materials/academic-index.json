@@ -1,0 +1,31 @@
+{
+  "subjects": [
+    {
+      "id": "2026-2027-cse-s5-database-management-systems",
+      "academicYear": "2026-2027",
+      "branch": "CSE",
+      "semester": "S5",
+      "subjectName": "Database Management Systems",
+      "subjectCode": "DEMO-DBMS",
+      "path": "materials/2026-2027/CSE/S5/database-management-systems/"
+    },
+    {
+      "id": "2026-2027-ece-s3-python-programming",
+      "academicYear": "2026-2027",
+      "branch": "ECE",
+      "semester": "S3",
+      "subjectName": "Python Programming",
+      "subjectCode": "DEMO-PYP",
+      "path": "materials/2026-2027/ECE/S3/python-programming/"
+    },
+    {
+      "id": "2025-2026-cse-s4-operating-systems",
+      "academicYear": "2025-2026",
+      "branch": "CSE",
+      "semester": "S4",
+      "subjectName": "Operating Systems",
+      "subjectCode": "DEMO-OS",
+      "path": "materials/2025-2026/CSE/S4/operating-systems/"
+    }
+  ]
+}

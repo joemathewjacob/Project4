@@ -1,0 +1,48 @@
+{
+  "materials": [
+    {
+      "title": "Syllabus (placeholder)",
+      "category": "syllabus",
+      "type": "Syllabus",
+      "file": "syllabus/syllabus.md",
+      "description": "Replace with the official syllabus."
+    },
+    {
+      "title": "Module 1 Lecture Notes",
+      "category": "modules",
+      "module": "module-01",
+      "type": "Lecture Notes",
+      "file": "modules/module-01/lecture-notes.md",
+      "description": "Sample notes for Python Basics."
+    },
+    {
+      "title": "Module 2 Lecture Notes",
+      "category": "modules",
+      "module": "module-02",
+      "type": "Lecture Notes",
+      "file": "modules/module-02/lecture-notes.md",
+      "description": "Sample notes for Functions and Data Structures."
+    },
+    {
+      "title": "Assignment 1",
+      "category": "assignments",
+      "type": "Assignment",
+      "file": "assignments/assignment-01.md",
+      "description": "Sample practice questions."
+    },
+    {
+      "title": "Sample Program",
+      "category": "sample-programs",
+      "type": "Sample Program",
+      "file": "sample-programs/demo.py",
+      "description": "Tiny demo program (previewed, never executed)."
+    },
+    {
+      "title": "Reference List",
+      "category": "references",
+      "type": "Reference",
+      "file": "references/references.md",
+      "description": "Placeholder reference list."
+    }
+  ]
+}

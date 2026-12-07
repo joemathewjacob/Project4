@@ -1,0 +1,23 @@
+{
+  "subjectName": "Database Management Systems",
+  "subjectCode": "DEMO-DBMS",
+  "academicYear": "2026-2027",
+  "branch": "CSE",
+  "semester": "S5",
+  "scheme": "[Curriculum Scheme]",
+  "description": "[Placeholder description for Database Management Systems. Replace with a short subject summary.]",
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Introduction to DBMS"
+    },
+    {
+      "id": "module-02",
+      "name": "Relational Model and SQL"
+    },
+    {
+      "id": "module-03",
+      "name": "Normalization"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "subjectName": "Python Programming",
+  "subjectCode": "DEMO-PYP",
+  "academicYear": "2026-2027",
+  "branch": "ECE",
+  "semester": "S3",
+  "scheme": "[Curriculum Scheme]",
+  "description": "[Placeholder description for Python Programming. Replace with a short subject summary.]",
+  "modules": [
+    {
+      "id": "module-01",
+      "name": "Python Basics"
+    },
+    {
+      "id": "module-02",
+      "name": "Functions and Data Structures"
+    }
+  ]
+}
